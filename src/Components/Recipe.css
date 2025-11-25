@@ -1,0 +1,56 @@
+.msg {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  align-items: flex-start;
+  max-width: 900px;
+  margin: auto;
+}
+
+.msg img {
+  width: 350px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.info h3 {
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.info p {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.info button {
+  background-color: #ff9800;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
+.yt-btn {
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
